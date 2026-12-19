@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Regenerative Crop Rotation Recommender Logo">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#a7f3d0"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded badge background -->
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="url(#bgGrad)"/>
+  <!-- Outer subtle rotation ring -->
+  <path d="M64 26 A38 38 0 1 1 28.5 77" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="4" stroke-linecap="round"/>
+  <path d="M64 102 A38 38 0 0 1 26 64" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="4" stroke-linecap="round"/>
+  <!-- Arrowhead on rotation arc -->
+  <polygon points="26,56 19,68 33,68" fill="#ffffff" fill-opacity="0.9"/>
+  <!-- Central sprout / leaf -->
+  <path d="M64 86 L64 48" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M64 66 C64 50, 82 42, 90 44 C90 58, 78 68, 64 66 Z" fill="url(#leafGrad)"/>
+  <path d="M64 74 C64 60, 48 52, 40 54 C40 66, 52 76, 64 74 Z" fill="#ffffff" fill-opacity="0.92"/>
+  <!-- Soil base arc -->
+  <path d="M46 88 Q64 94 82 88" fill="none" stroke="#a7f3d0" stroke-width="3.5" stroke-linecap="round"/>
+</svg>
